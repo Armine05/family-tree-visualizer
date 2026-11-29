@@ -1,0 +1,31 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and uv artifacts
+.venv/
+venv/
+env/
+.uv/
+
+# Test and coverage caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local test exports
+*.html
+*.json
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store

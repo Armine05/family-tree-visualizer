@@ -1,0 +1,19 @@
+[project]
+name = "family-tree-visualizer"
+version = "1.0.0"
+description = "Interactive desktop family tree builder with tidy-tree layout, cycle-safe graph model, and dual-view XSS-safe HTML/SVG export."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "networkx>=3.0",
+    "matplotlib>=3.8",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=7.4",
+]
+
+[tool.uv]
+package = false
+python-preference = "system"

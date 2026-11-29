@@ -38,8 +38,8 @@ Explorer view, so a tree can be edited locally and shared anywhere.
 ### Option A — Fast setup with uv (recommended)
 
 ```bash
-git clone https://github.com/Armine05/tohmacar.git
-cd tohmacar
+git clone https://github.com/Armine05/family-tree-visualizer.git
+cd family-tree-visualizer
 uv sync
 uv run python app.py
 ```
@@ -47,8 +47,8 @@ uv run python app.py
 ### Option B — Standard pip + venv
 
 ```bash
-git clone https://github.com/Armine05/tohmacar.git
-cd tohmacar
+git clone https://github.com/Armine05/family-tree-visualizer.git
+cd family-tree-visualizer
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt

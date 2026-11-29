@@ -10,6 +10,17 @@ Explorer view, so a tree can be edited locally and shared anywhere.
 
 ## Features
 
+## Screenshots
+
+### Desktop Application (Tkinter + Dynamic Tidy-Tree Layout)
+![Desktop Family Tree Visualizer](docs/screenshots/desktop-app.png)
+
+### Interactive HTML Export — Full Tree (SVG with Zoom, Pan & Search)
+![Interactive SVG Tree View](docs/screenshots/html-svg-view.png)
+
+### Interactive HTML Export — Explorer View (Parent → Children Drill-Down)
+![Explorer View](docs/screenshots/html-explorer-view.png)
+
 - **Desktop GUI:** add, edit, and delete people; connect parents to children;
   navigate a scrollable, dynamically sized canvas with Windows/Mac/Linux zoom
   controls (Zoom In / Zoom Out / Fit / 100% and Ctrl + Mouse Wheel).
